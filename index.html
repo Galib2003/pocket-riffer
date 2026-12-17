@@ -271,6 +271,8 @@ section{scroll-margin-top:52px}
 <form id="pr-signup" action="https://formsubmit.co/edgalib121212@gmail.com" method="POST" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; max-width: 480px; padding-top: 12px">
 <input type="hidden" name="_subject" value="New Pocket Riffer signup">
 <input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://galib2003.github.io/pocket-riffer/?signup=thanks#updates">
 <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label for="pr-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</label>
 <input id="pr-email" name="email" type="email" required placeholder="Email address" style="flex: 1 1 240px; min-width: 0; height: 52px; padding: 0 20px; border-radius: 14px; border: 1px solid #DCD3D0; background: #FFFFFF; color: #1D1D1F; font-size: 17px; font-family: Inter, sans-serif">
@@ -343,25 +345,20 @@ section{scroll-margin-top:52px}
     }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
     els.forEach(function (t) { t.classList.add('pr-rv'); io.observe(t); });
   }
-  // Signup form: send the address to the owner's inbox
+  // Signup form: posts to FormSubmit, which emails the owner and returns here
   var form = document.getElementById('pr-signup');
-  if (form) {
-    var msg = document.getElementById('pr-signup-msg');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
+  var msg = document.getElementById('pr-signup-msg');
+  if (form && msg) {
+    form.addEventListener('submit', function () {
       var btn = form.querySelector('button[type="submit"]');
-      var data = new FormData(form);
-      if (data.get('_honey')) return;
-      btn.disabled = true; msg.style.color = '#6E6E73'; msg.textContent = 'Sending…';
-      fetch('https://formsubmit.co/ajax/edgalib121212@gmail.com', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ email: data.get('email'), _subject: 'New Pocket Riffer signup', _template: 'table' })
-      }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
-        .then(function () { form.reset(); msg.style.color = '#1D1D1F'; msg.textContent = 'Thanks! You’ll hear from us when there’s something new.'; })
-        .catch(function () { msg.style.color = '#C8281C'; msg.textContent = 'That didn’t go through. Please try again in a moment.'; })
-        .finally(function () { btn.disabled = false; });
+      btn.disabled = true; msg.textContent = 'Sending\u2026';
+      setTimeout(function () { btn.disabled = false; }, 8000);
     });
+    if (/[?&]signup=thanks/.test(location.search)) {
+      msg.style.color = '#1D1D1F';
+      msg.textContent = 'Thanks! You\u2019ll hear from us when there\u2019s something new.';
+      history.replaceState(null, '', location.pathname + '#updates');
+    }
   }
 })();
 </script>
