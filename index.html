@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Riffer — A guitar you can carry in your pocket</title>
+<meta name="description" content="Pocket Riffer is a design concept for a pocket-sized guitar: pick a chord with your left thumb, strum with your right.">
+<meta property="og:title" content="Pocket Riffer">
+<meta property="og:description" content="A guitar you can carry in your pocket. A design concept.">
+<meta property="og:image" content="hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 400%27 fill=%27%23D92D20%27 stroke=%27%23D92D20%27%3E%3Cg transform=%27translate(-14 0)%27%3E%3Cg transform=%27rotate(-6 128 300)%27%3E%3Crect x=%27102%27 y=%2762%27 width=%2756%27 height=%27250%27 rx=%2728%27/%3E%3C/g%3E%3Cg transform=%27rotate(6 292 300)%27%3E%3Crect x=%27266%27 y=%2742%27 width=%2756%27 height=%27270%27 rx=%2728%27/%3E%3C/g%3E%3Crect x=%27100%27 y=%27190%27 width=%27228%27 height=%27146%27 rx=%2764%27/%3E%3Cline x1=%27288%27 y1=%27324%27 x2=%27370%27 y2=%27246%27 stroke-width=%2750%27 stroke-linecap=%27round%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#C8281C}a:hover{text-decoration:underline}
+.pr-pill:hover{background:#B42318 !important;text-decoration:none}
+.pr-key:active{transform:translateY(1px)}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+section{scroll-margin-top:52px}
+@keyframes pr-arrive{from{opacity:0.15;transform:translateY(24px)}to{opacity:1;transform:none}}
+.pr-arrive{animation:pr-arrive 700ms cubic-bezier(0.22,1,0.36,1)}
+@media (prefers-reduced-motion: reduce){.pr-arrive{animation:none}}
+.pr-rv{opacity:0;transform:translateY(28px);transition:opacity 900ms cubic-bezier(0.22,1,0.36,1),transform 900ms cubic-bezier(0.22,1,0.36,1)}
+.pr-rv.pr-in{opacity:1;transform:none}
+.pr-rv.pr-now{transition:none}
+</style>
+</head>
+<body>
+<div id="pr-root" style="font-family: Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif; color: #1D1D1F; background: #FFFFFF; -webkit-font-smoothing: antialiased">
+<svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs><symbol id="pr-logo" viewBox="0 0 400 400">
+<g transform="translate(-14 0)">
+<g transform="rotate(-6 128 300)"><rect x="102" y="62" width="56" height="250" rx="28"></rect></g>
+<g transform="rotate(6 292 300)"><rect x="266" y="42" width="56" height="270" rx="28"></rect></g>
+<rect x="100" y="190" width="228" height="146" rx="64"></rect>
+<line x1="288" y1="324" x2="370" y2="246" stroke-width="50" stroke-linecap="round"></line>
+<path fill="#FFFFFF" d="M-4 33 C-12 24 -30 -2 -30 -14 C-30 -30 -16 -36 0 -36 C16 -36 30 -30 30 -14 C30 -2 12 24 4 33 C2 36 -2 36 -4 33 Z" transform="translate(170 258) rotate(-22) scale(1.02)"></path>
+<path fill="#FFFFFF" d="M-4 33 C-12 24 -30 -2 -30 -14 C-30 -30 -16 -36 0 -36 C16 -36 30 -30 30 -14 C30 -2 12 24 4 33 C2 36 -2 36 -4 33 Z" transform="translate(256 266) rotate(20) scale(1.02)"></path>
+</g>
+</symbol></defs></svg>
+
+<nav aria-label="Pocket Riffer" style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.82); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08)">
+<div style="max-width: 1024px; margin: 0 auto; padding: 0 24px; min-height: 52px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px">
+<a href="#top" data-go style="color: #1D1D1F; text-decoration: none; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 400 400" fill="#D92D20" stroke="#D92D20"><use href="#pr-logo"></use></svg>Pocket Riffer</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 13px">
+<a href="#why" data-go style="color: #424245; text-decoration: none">Overview</a>
+<a href="#stage" data-go style="color: #424245; text-decoration: none">Design</a>
+<a href="#how" data-go style="color: #424245; text-decoration: none">Controls</a>
+<a href="#story" data-go style="color: #424245; text-decoration: none">Story</a>
+<a class="pr-pill" href="#updates" data-go style="background: #D92D20; color: #FFFFFF; text-decoration: none; font-weight: 500; padding: 6px 14px; border-radius: 999px; min-height: 28px; box-sizing: border-box; display: flex; align-items: center">Get updates</a>
+</div>
+</div>
+</nav>
+
+<section id="top" style="background: #FFFFFF; padding: 80px 24px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; overflow: hidden">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">A design concept</p>
+<h1 style="margin: 0; font-size: clamp(52px, 7.5vw, 96px); font-weight: 700; letter-spacing: -0.04em; line-height: 1">Pocket Riffer</h1>
+<p style="margin: 0; font-size: clamp(24px, 2.8vw, 34px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2">A guitar you can carry in your pocket.</p>
+<p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.5; color: #6E6E73; text-wrap: pretty">Pick a chord with your left thumb, strum it with your right, and record the idea before it’s gone.</p>
+<div class="pr-cta" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px; padding-top: 8px; font-size: 17px">
+<a class="pr-pill" href="#updates" data-go style="background: #D92D20; color: #FFFFFF; text-decoration: none; padding: 12px 24px; border-radius: 999px">Get updates</a>
+<a href="#how" data-go style="color: #C8281C; text-decoration: none; padding: 12px 0">See how it plays ›</a>
+</div>
+<div style="width: 100%; max-width: 1180px; margin-top: 8px; aspect-ratio: 16 / 9; overflow: hidden">
+<img fetchpriority="high" src="hero.jpg" alt="Two Pocket Riffer devices: one showing the white front with the chord ring on screen, the other turned to show the brushed red aluminum back with the logo" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: radial-gradient(ellipse 53% 51% at 50% 50%, #000 70%, transparent 100%); mask-image: radial-gradient(ellipse 53% 51% at 50% 50%, #000 70%, transparent 100%)">
+</div>
+</section>
+
+<section id="finishes" style="background: #FFFFFF; padding: 72px 0 120px; overflow-x: hidden">
+<div style="max-width: 1024px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">Finishes</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Grey. Red. Blue.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">One design in three brushed aluminum finishes. <span style="color: #1D1D1F">Every model has a white face and the logo machined into the back.</span></p>
+</div>
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; margin-top: 32px">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; height: 13%; background: linear-gradient(180deg, #FFFFFF 0%, rgba(255,255,255,0.6) 45%, rgba(255,255,255,0) 100%); pointer-events: none; z-index: 1"></div>
+<video id="pr-video" src="finishes.mp4" poster="finishes-poster.jpg" preload="auto" playsinline muted aria-label="Grey, red and blue Pocket Riffers floating side by side, each turning in turn to show its brushed aluminum back with the engraved logo" style="display: block; width: 100%; height: 100%; object-fit: cover; background: #FFFFFF"></video>
+</div>
+<div style="display: flex; justify-content: center; gap: 36px; margin-top: 8px">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #8E8E93; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12)"></span><span style="font-size: 14px; color: #424245">Grey</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #C8281C; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12)"></span><span style="font-size: 14px; color: #424245">Red</span></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 26px; height: 26px; border-radius: 50%; background: #1F4FA3; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.12)"></span><span style="font-size: 14px; color: #424245">Blue</span></div>
+</div>
+</section>
+
+<section id="why" style="background: #F7F4F3; color: #1D1D1F; padding: 128px 24px">
+<div style="max-width: 1024px; margin: 0 auto; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 18px; text-align: center; align-items: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">Why it exists</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Ideas don’t wait<br>for a guitar.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">Pocket Riffer is a dedicated instrument for working out chord progressions and rhythms <span style="color: #1D1D1F">when your guitar isn’t with you.</span></p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15">Always with you.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #6E6E73">Pocket-sized and phone-thin, so it comes along on the bus, between classes, or wherever an idea shows up.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15">Ready in seconds.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #6E6E73">No phone to unlock, no app to open, no notifications. Switch it on and the chord ring is waiting.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 28px; padding: 40px 36px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15">Controls you already know.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #6E6E73">A joystick, four face buttons and four shoulder keys. If you’ve held a handheld game console, your thumbs know where to go.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="stage" style="background: #000000; color: #F5F5F7; padding: 128px 24px 0; overflow: hidden">
+<div style="max-width: 1024px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #FF8A80">Design</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Made for<br>the spotlight.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #A1A1A6; text-wrap: pretty">A brushed aluminum frame and a clean white face, <span style="color: #F5F5F7">with a screen that shows the key, the chord you’re holding and the seven others around it.</span></p>
+<div style="width: 100%; max-width: 1180px; aspect-ratio: 43 / 24; overflow: hidden; margin-top: 24px">
+<img loading="lazy" src="stage.jpg" alt="Pocket Riffer on a black background with a red rim light, the joystick in the second fret zone and the screen showing the chord ring in C with Am highlighted" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 100%); mask-image: linear-gradient(180deg, #000 80%, transparent 100%)">
+</div>
+</div>
+</section>
+
+<section id="slim" style="background: #FFFFFF; color: #1D1D1F; padding: 128px 24px 48px">
+<div style="max-width: 1024px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">Profile</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Thin enough<br>for any pocket.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">A flat aluminum body, <span style="color: #1D1D1F">with four shoulder keys along the top edge, right under your index fingers.</span></p>
+<div style="width: 100%; max-width: 1100px; aspect-ratio: 2 / 1; overflow: hidden; margin-top: 16px">
+<img loading="lazy" src="profile.jpg" alt="Edge-on view of Pocket Riffer showing its thin brushed red aluminum top edge with four slim shoulder keys" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; -webkit-mask-image: radial-gradient(ellipse 58% 54% at 50% 50%, #000 74%, transparent 100%); mask-image: radial-gradient(ellipse 58% 54% at 50% 50%, #000 74%, transparent 100%)">
+</div>
+</div>
+</section>
+
+<section id="mark" style="background: #FFFFFF; color: #1D1D1F; padding: 80px 0 0; overflow-x: hidden">
+<div style="max-width: 1024px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">The back</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Signed in<br>aluminum.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">The Pocket Riffer mark is machined into the brushed aluminum back of every model. <span style="color: #1D1D1F">No sticker, no print, nothing to wear off.</span></p>
+</div>
+<div style="position: relative; width: 100%; aspect-ratio: 43 / 24; overflow: hidden; margin-top: 40px">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; height: 13%; background: linear-gradient(180deg, #FFFFFF 0%, rgba(255,255,255,0.6) 45%, rgba(255,255,255,0) 100%); pointer-events: none; z-index: 1"></div>
+<img loading="lazy" src="back-logo.jpg" alt="The brushed red aluminum back of Pocket Riffer with the rock-on hand logo engraved in the center" style="display: block; width: 100%; height: 100%; object-fit: cover">
+</div>
+</section>
+
+<section id="how" style="background: #B3261E; color: #FFFFFF; padding: 128px 24px">
+<div style="max-width: 1024px; margin: 0 auto; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-direction: column; gap: 18px; text-align: center; align-items: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #FFD9D4">Controls</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Two hands.<br>Two jobs.</h2>
+<p style="margin: 0; max-width: 640px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #FFE8E5">As on a real guitar, your left hand chooses the chord and your right hand decides how it sounds.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 56px 64px">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 18px; margin-bottom: 18px">
+<div style="aspect-ratio: 1 / 1; border-radius: 28px; overflow: hidden; box-shadow: 0 30px 60px rgba(60,8,4,0.35)">
+<img loading="lazy" src="slider.jpg" alt="Close-up of the fret slider: a brushed red aluminum joystick in a white recessed track with fret lines" style="display: block; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #FFD9D4">THE FRET SLIDER</p>
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 32px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12">A guitar neck under one thumb.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #FFE8E5">Six fret zones and one aluminum joystick. Slide to change key, tilt to change chord.</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.02em">Left hand</h3><p style="margin: 0; font-size: 17px; color: #FFD9D4">Chooses the chord.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">FRET SLIDER</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Move along the neck.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Slide the joystick through six fret zones. Each zone is a different key.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">JOYSTICK</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Tilt to pick a chord.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Eight directions, eight chords. The screen shows them in the same ring.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">L1</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Hold to slide.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">The joystick moves between zones only while L1 is held, so a tilt never changes the key by accident.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">L2</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Change the chord.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Hold for the chord’s variation, such as major to minor or adding a 7th.</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 18px; margin-bottom: 18px">
+<div style="aspect-ratio: 1 / 1; border-radius: 28px; overflow: hidden; box-shadow: 0 30px 60px rgba(60,8,4,0.35)">
+<img loading="lazy" src="buttons.jpg" alt="Close-up of the four pick-shaped face buttons X, Y, B and A on the white face beside the red aluminum frame" style="display: block; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #FFD9D4">THE PICK BUTTONS</p>
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 32px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12">Four picks, one thumb.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #FFE8E5">Each button is shaped like a guitar pick. Strum, pick single notes and play bass without moving your hand.</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.02em">Right hand</h3><p style="margin: 0; font-size: 17px; color: #FFD9D4">Decides how it sounds.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">A</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Down-strum.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">The bottom button strums down, matching the motion of your hand.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">X</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Up-strum.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">The top button strums up. Alternate A and X to play a rhythm.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">Y</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Bass note.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Plays only the root of the chord, for boom-chick patterns.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">B</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Next note.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Steps through the chord one string at a time, for simple fingerpicking.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">R1</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Palm mute.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Hold for short, muted strums.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 18px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #FFD9D4">R2</p>
+<h4 style="margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">Let ring.</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #FFE8E5">Hold to let a chord sustain into the next one.</p>
+</div>
+</div>
+</div>
+<p style="margin: 0; text-align: center; font-size: 13px; color: #FFD9D4">Proposed control layout. Y, B and L2 are still being explored.</p>
+</div>
+</section>
+
+<section id="try" style="background: #FFFFFF; color: #1D1D1F; padding: 128px 0 0; overflow: hidden">
+<div style="max-width: 1024px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">In your hands</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Held like a game.<br>Played like a guitar.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">Left thumb on the fret slider, right thumb on the pick buttons, <span style="color: #1D1D1F">index fingers on the shoulder keys.</span></p>
+</div>
+<div style="width: 100%; aspect-ratio: 43 / 24; overflow: hidden; margin-top: 56px">
+<img loading="lazy" src="in-hand.jpg" alt="Two hands holding Pocket Riffer straight on: left thumb on the red joystick, right thumb pressing the A button, the screen showing the chord ring with G highlighted" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+</div>
+</section>
+
+<section id="story" style="background: #FFFFFF; color: #1D1D1F; padding: 128px 24px">
+<div style="max-width: 1024px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; text-align: center; align-items: center">
+<p style="margin: 0; font-size: 17px; font-weight: 600; color: #C8281C">The story</p>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">From prototype<br>to product.</h2>
+<p style="margin: 0; max-width: 680px; font-size: 21px; line-height: 1.5; font-weight: 500; color: #6E6E73; text-wrap: pretty">Pocket Riffer began as a working hardware prototype. <span style="color: #1D1D1F">This concept takes what it proved and designs it into something you’d want to carry every day.</span></p>
+</div>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<div style="border-radius: 28px; background: #F7F4F3; padding: 36px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #C8281C">THE PROTOTYPE</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Proof that it works.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #6E6E73">An unfinished hardware build made during a final undergraduate semester in computer engineering, built purely out of curiosity.</p>
+</div>
+<div style="border-radius: 28px; background: #F7F4F3; padding: 36px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #C8281C">THE DESIGN</p>
+<h3 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Made to be carried.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #6E6E73">A slim aluminum body, game-style controls mapped to guitar playing, a chord-ring screen and a logo built from the product’s own initials.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="updates" style="background: #F7F4F3; color: #1D1D1F; padding: 128px 24px">
+<div style="max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<svg aria-hidden="true" width="56" height="56" viewBox="0 0 400 400" fill="#D92D20" stroke="#D92D20"><use href="#pr-logo"></use></svg>
+<h2 style="margin: 0; font-size: clamp(40px, 5.5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; text-wrap: balance">Follow the build.</h2>
+<p style="margin: 0; font-size: 21px; line-height: 1.5; color: #6E6E73">Get an email when there’s something new to see: renders, prototype progress and design changes.</p>
+<form style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; width: 100%; max-width: 480px; padding-top: 12px">
+<label for="pr-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</label>
+<input id="pr-email" type="email" placeholder="Email address" style="flex: 1 1 240px; min-width: 0; height: 52px; padding: 0 20px; border-radius: 14px; border: 1px solid #DCD3D0; background: #FFFFFF; color: #1D1D1F; font-size: 17px; font-family: Inter, sans-serif">
+<button class="pr-pill" type="button" style="height: 52px; padding: 0 26px; border: 0; border-radius: 999px; background: #D92D20; color: #FFFFFF; font-weight: 500; font-size: 17px; cursor: pointer; font-family: Inter, sans-serif">Get updates</button>
+</form>
+</div>
+</section>
+
+<footer style="background: #F7F4F3; color: #6E6E73; padding: 0 24px 40px">
+<div style="max-width: 1024px; margin: 0 auto; border-top: 1px solid #E3DCDA; padding-top: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 12px; line-height: 1.5">
+<p style="margin: 0">Pocket Riffer is a design concept. Product images are renderings; the device, controls and finishes are subject to change.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px">
+<span style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 400 400" fill="#C8281C" stroke="#C8281C"><use href="#pr-logo"></use></svg>A self-directed design project · Iowa State University</span>
+<span>2026</span>
+</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Smooth scroll for nav and buttons
+  document.querySelectorAll('a[data-go]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var id = (link.getAttribute('href') || '').slice(1);
+      var target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      history.replaceState(null, '', '#' + id);
+      var head = target.querySelector('h1, h2');
+      if (head && !reduce) { head.classList.remove('pr-arrive'); void head.offsetWidth; head.classList.add('pr-arrive'); }
+    });
+  });
+  // Finishes video: play once when half visible, reset when scrolled back above it
+  var el = document.getElementById('pr-video');
+  if (el) {
+    el.muted = true; el.loop = false;
+    if (reduce) {
+      var toEnd = function () { try { el.currentTime = Math.max(0, el.duration - 0.05); } catch (e) {} };
+      if (el.readyState >= 1) toEnd(); else el.addEventListener('loadedmetadata', toEnd, { once: true });
+    } else {
+      var play = function () { var p = el.play(); if (p && p.catch) p.catch(function () {}); };
+      if (!('IntersectionObserver' in window)) { play(); }
+      else {
+        var armed = true;
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting && en.intersectionRatio >= 0.5) { if (armed) { armed = false; play(); } }
+            else if (!en.isIntersecting && en.boundingClientRect.top > 0) { el.pause(); try { el.currentTime = 0; } catch (e) {} armed = true; }
+          });
+        }, { threshold: [0, 0.5] }).observe(el);
+      }
+    }
+  }
+  // Text rises in on load and while scrolling down
+  var root = document.getElementById('pr-root');
+  if (root && !reduce && 'IntersectionObserver' in window) {
+    var els = root.querySelectorAll('section h1, section h2, section h3, section h4, section p, #top .pr-cta');
+    var io = new IntersectionObserver(function (entries) {
+      var n = 0;
+      entries.forEach(function (en) {
+        var t = en.target;
+        if (en.isIntersecting) { t.style.transitionDelay = (n++ * 90) + 'ms'; t.classList.add('pr-in'); io.unobserve(t); }
+        else if (en.boundingClientRect.top < 0) { t.classList.add('pr-now', 'pr-in'); io.unobserve(t); }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (t) { t.classList.add('pr-rv'); io.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
