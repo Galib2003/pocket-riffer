@@ -345,20 +345,29 @@ section{scroll-margin-top:52px}
     }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
     els.forEach(function (t) { t.classList.add('pr-rv'); io.observe(t); });
   }
-  // Signup form: posts to FormSubmit, which emails the owner and returns here
+  // Signup form: sends in the background and confirms instantly
   var form = document.getElementById('pr-signup');
   var msg = document.getElementById('pr-signup-msg');
   if (form && msg) {
-    form.addEventListener('submit', function () {
-      var btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true; msg.textContent = 'Sending\u2026';
-      setTimeout(function () { btn.disabled = false; }, 8000);
-    });
-    if (/[?&]signup=thanks/.test(location.search)) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new FormData(form);
+      if (data.get('_honey')) return;
+      var body = new URLSearchParams({
+        email: data.get('email'),
+        _subject: 'New Pocket Riffer signup',
+        _captcha: 'false',
+        _template: 'table'
+      });
+      fetch(form.action, { method: 'POST', mode: 'no-cors', body: body, keepalive: true })
+        .catch(function () {
+          msg.style.color = '#C8281C';
+          msg.textContent = 'That didn\u2019t go through. Please check your connection and try again.';
+        });
+      form.reset();
       msg.style.color = '#1D1D1F';
       msg.textContent = 'Thanks! You\u2019ll hear from us when there\u2019s something new.';
-      history.replaceState(null, '', location.pathname + '#updates');
-    }
+    });
   }
 })();
 </script>
